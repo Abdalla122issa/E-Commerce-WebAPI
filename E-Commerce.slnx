@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Domain/Domain.csproj" Id="45ed43d4-3548-47d9-a0fb-f3f96452ac9b" />
+    <Project Path="ServiceAbstraction/ServiceAbstraction.csproj" Id="04ee5ded-7e81-419a-be51-1cd595d64129" />
+    <Project Path="ServiceImplementation/ServiceImplementation.csproj" Id="82b7079d-0531-427c-a526-da8563ef5b05" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Persistence/Persistence.csproj" Id="9090e08e-1936-4cb3-9ace-dcde1772f0d8" />
+    <Project Path="Presentation/Presentation.csproj" Id="896288ae-eb26-4c96-909d-f677d7695be7" />
+  </Folder>
+  <Project Path="E-Commerce/E-Commerce.csproj" />
+  <Project Path="Shared/Shared.csproj" Id="d0ad2d00-dcf2-408d-bfc5-45636dc3e60d" />
+</Solution>
